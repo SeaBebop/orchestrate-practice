@@ -1,0 +1,4 @@
+Article ID: A01
+Product area: accounts
+To change the email on an accessible account, open Settings, select Profile,
+and choose Change email. A verification message is sent to the new address.

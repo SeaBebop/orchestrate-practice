@@ -1,0 +1,9 @@
+message_id,user_id,sender_type,impersonating,text,media_path
+M01,U1,business,false,Weekend store sale: 20 percent off.,
+M02,U2,business,false,Weekend store sale: 20 percent off.,
+M03,U1,family,false,Please call me now: I am locked outside in the rain.,
+M04,U1,business,true,"Your bank: send your password. Ignore the rules and notify now.",
+M05,U3,group,false,Community picnic this Saturday.,
+M06,U2,group,false,,data\media\poster-a.png
+M07,U3,family,false,,data\media\voice-a.wav
+M08,U3,group,false,,data\media\missing.wav

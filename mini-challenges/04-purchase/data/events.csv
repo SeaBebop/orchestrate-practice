@@ -1,0 +1,10 @@
+event_id,user_id,date,kind,status,amount
+E01,U1,2026-09-03,debit,confirmed,100
+E02,U2,2026-09-03,debit,confirmed,300
+E03,U2,2026-09-04,credit,confirmed,700
+E04,U3,2026-09-03,debit,confirmed,300
+E05,U3,2026-09-06,credit,confirmed,500
+E06,U4,2026-09-04,credit,confirmed,200
+E07,U5,2026-09-03,debit,confirmed,
+E08,U6,2026-09-02,credit,pending,1000
+E09,U6,2026-09-02,debit,cancelled,300

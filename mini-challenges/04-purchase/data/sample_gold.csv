@@ -1,0 +1,2 @@
+request_id,amount_safe_to_pay,affordability_status,recommended_payment_method,payment_plan,earliest_date_for_full_payment
+SAMPLE01,300.00,affordable_now,full_payment,2026-09-01:300.00,2026-09-01

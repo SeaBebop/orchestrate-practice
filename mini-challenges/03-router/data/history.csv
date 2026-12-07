@@ -1,0 +1,5 @@
+message_id,user_id,description,reaction
+H01,U1,Local store promotion,opened
+H02,U2,Local store promotion,muted
+H03,U3,Community picnic announcement,opened
+H04,U1,Family check-in,replied

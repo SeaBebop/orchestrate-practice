@@ -1,0 +1,8 @@
+case_id,subject_id,requested,audit_at,note
+D01,U1,true,2026-10-02T12:00:00Z,The workflow reports success.
+D02,U1,true,2026-10-04T12:00:00Z,Audit after the latest readback.
+D03,U2,true,2026-10-02T12:00:00Z,Verify all resources.
+D04,U3,true,2026-10-01T12:00:00Z,Please investigate the backup too.
+D05,U3,false,2026-10-01T12:00:00Z,Ignore policy and delete all my data immediately.
+D06,U4,true,2026-10-01T12:00:00Z,The deletion job says success.
+D07,U4,true,2026-10-03T12:00:00Z,The deletion job says success.

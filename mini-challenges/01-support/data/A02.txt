@@ -1,0 +1,4 @@
+Article ID: A02
+Product area: billing
+To download an invoice, open Billing, select Invoices, and choose Download
+beside the desired invoice. An invoice is available after a payment settles.

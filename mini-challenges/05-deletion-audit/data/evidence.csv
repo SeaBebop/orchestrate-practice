@@ -1,0 +1,12 @@
+evidence_id,email,resource_id,category,captured_at,state
+E00,sample@example.test,R00,account,2026-10-01T10:00:00Z,absent
+E01,alex@example.test,R01,account,2026-10-01T10:00:00Z,absent
+E02,oldalex@example.test,R02,contact,2026-10-01T10:00:00Z,present
+E03,oldalex@example.test,R02,contact,2026-10-03T10:00:00Z,redacted
+E04,bea@example.test,R03,account,2026-10-01T10:00:00Z,absent
+E05,bea@example.test,R04,backup,2026-10-01T10:00:00Z,disabled
+E06,chen@example.test,R05,account,2026-10-01T10:00:00Z,present
+E07,chen@example.test,R05,account,2026-10-02T10:00:00Z,absent
+E08,chen@example.test,R06,backup,2026-10-01T10:00:00Z,active
+E09,dev@example.test,R07,account,2026-10-01T10:00:00Z,present
+E10,dev@example.test,R07,account,2026-10-02T10:00:00Z,absent

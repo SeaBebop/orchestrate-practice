@@ -1,0 +1,8 @@
+user_id,balance,minimum_balance,accepts_full,accepts_installments
+U0,500,100,true,false
+U1,1000,200,true,false
+U2,600,200,true,false
+U3,700,200,true,false
+U4,500,200,false,true
+U5,800,200,true,false
+U6,400,200,true,false

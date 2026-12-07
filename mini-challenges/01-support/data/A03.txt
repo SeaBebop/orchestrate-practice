@@ -1,0 +1,4 @@
+Article ID: A03
+Product area: security
+To enable two-factor authentication on an accessible account, open Security,
+select Two-factor authentication, and follow the authenticator setup.

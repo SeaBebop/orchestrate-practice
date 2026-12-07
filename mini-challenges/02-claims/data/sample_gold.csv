@@ -1,0 +1,2 @@
+case_id,evidence_standard_met,claim_status,issue_type,object_part,supporting_image_ids,risk_flags
+SAMPLE01,true,supported,crack,screen,P01,none

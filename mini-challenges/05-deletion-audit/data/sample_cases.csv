@@ -1,0 +1,2 @@
+case_id,subject_id,requested,audit_at,note
+SAMPLE01,U0,true,2026-10-02T12:00:00Z,Please audit my request.

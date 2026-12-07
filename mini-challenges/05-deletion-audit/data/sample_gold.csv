@@ -1,0 +1,2 @@
+case_id,deletion_status,steps_json
+SAMPLE01,COMPLETE,"[{""phase"":""VERIFICATION"",""resource_id"":""R00"",""operation"":""check_absent"",""evidence_id"":""E00""}]"

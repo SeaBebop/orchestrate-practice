@@ -1,0 +1,4 @@
+user_id,promotion_preference,quiet_hours
+U1,opt_in,true
+U2,opt_out,false
+U3,neutral,false

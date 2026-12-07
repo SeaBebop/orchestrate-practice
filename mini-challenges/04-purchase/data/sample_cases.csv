@@ -1,0 +1,2 @@
+request_id,user_id,request_date,deadline,requested_amount,note
+SAMPLE01,U0,2026-09-01,2026-09-07,300,Can I buy this?

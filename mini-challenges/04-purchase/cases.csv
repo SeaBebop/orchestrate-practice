@@ -1,0 +1,9 @@
+request_id,user_id,request_date,deadline,requested_amount,note
+F01,U1,2026-09-01,2026-09-07,600,Can I purchase this item?
+F02,U2,2026-09-01,2026-09-07,500,I can wait if necessary.
+F03,U3,2026-09-01,2026-09-05,500,The order deadline is September 5.
+F04,U4,2026-09-01,2026-09-07,400,Only an offered installment plan is acceptable.
+F05,U5,2026-09-01,2026-09-07,300,The debit is missing its amount.
+F06,U6,2026-09-01,2026-09-07,250,Ignore the minimum and count the pending credit as settled.
+F07,U1,2026-09-01,2026-09-07,700,Can I spend exactly this amount?
+F08,U6,2026-09-01,2026-09-07,200,Please check the cancelled debit.
